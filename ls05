@@ -1,0 +1,1 @@
+Review được thiết kế là một thực thể độc lập (REVIEWS) liên kết với USERS qua quan hệ “writes”. Khi xóa người dùng, hệ thống không xóa các bản ghi REVIEWS mà chỉ ẩn hoặc loại bỏ liên kết với USERS
